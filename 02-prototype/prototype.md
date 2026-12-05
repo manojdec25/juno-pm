@@ -5,6 +5,7 @@
 ## Prototype link
 
 _The public share URL from your build tool. No share URL? A screenshot of the working flow is fine, the prompt is what is assessed._
+<img width="885" height="1242" alt="image" src="https://github.com/user-attachments/assets/d475044f-4738-49a5-943a-171c88d604d1" />
 
 _____
 
